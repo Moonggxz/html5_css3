@@ -1,12 +1,5 @@
 @charset "UTF-8";
 
-/* Typical Device Breakpoints:
-    Pequenas telas: até 600px ou 576px 
-    Celular: 320-600px
-    Tablets: 600-1024px
-    Desktop: 992-1400px
-    Grandes Telas: 1400-1920px
-*/
 
 * {
     font-family: Arial, Helvetica, sans-serif;
@@ -19,12 +12,14 @@ body, html {
 }
 
 header {
-    background-color: khaki;
+    background-color: rgb(202, 194, 118);
 }
 
 header > h1 {
+    color: aliceblue;
     padding: 10px;
     text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.466);
 }
 
 span#burger {
@@ -40,6 +35,7 @@ span#burger {
 span#burger:hover {
     background-color: rgb(226, 214, 105);
     color: black;
+    transition: 0.75s;
 }
 
 menu {
