@@ -1,0 +1,155 @@
+@charset "UTF-8";
+
+/*Todas as Midías*/
+
+/* Typical Device Breakpoints
+Pequenas telas: até 600px ou 576px 
+Celular: 320-600px
+Tablets: 600-1024px
+Desktop: 992-1400px
+Grandes Telas: 1400-1920px
+*/
+
+/*@media screen and (max-width: 600px){
+    
+}
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    
+}*/
+
+@media print {
+
+    /*Impressão*/
+    * {
+        font-family: 'Courier New', Courier, monospace;
+
+    }
+
+    body {
+        background-image: url(../imagens/back-print.jpg);
+        /*Desnecessario*/
+
+
+    }
+
+    main h1 {
+        text-shadow: none;
+        color: black;
+    }
+
+    main {
+        border: 1px solid black;
+    }
+
+    #phone {
+        display: none;
+    }
+
+    #tablet {
+        display: none;
+    }
+
+    #print {
+        display: block;
+    }
+
+    #computador {
+        display: none;
+    }
+
+    #tv {
+        display: none;
+    }
+
+}
+
+@media screen and (min-width: 600px) and (max-width: 1024px) {
+
+    /* Tablet*/
+    body {
+        background-image: url(../imagens/back-tablet.jpg);
+    }
+
+    #phone {
+        display: none;
+    }
+
+    #tablet {
+        display: block;
+    }
+
+    #print {
+        display: none;
+    }
+
+    #computador {
+        display: none;
+    }
+
+    #tv {
+        display: none;
+    }
+
+}
+
+@media screen and (min-width: 992px) and (max-width: 1400px) {
+
+    /*Desktop*/
+    body {
+        background-image: url(../imagens/back-pc.jpg);
+
+    }
+
+    #phone {
+        display: none;
+    }
+
+    #tablet {
+        display: none;
+    }
+
+    #print {
+        display: none;
+    }
+
+    #computador {
+        display: block;
+    }
+
+    #tv {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 1400px) {
+
+    /* Grandes Telas */
+    body {
+        background-image: url(../imagens/back-tv.jpg);
+    }
+
+    main {
+        width: 700px;
+    }
+
+    #phone {
+        display: none;
+    }
+
+    #tablet {
+        display: none;
+    }
+
+    #print {
+        display: none;
+    }
+
+    #computador {
+        display: none;
+    }
+
+    #tv {
+        display: block;
+    }
+}
