@@ -134,11 +134,11 @@ main p {
 .formulario label {
     color: rgb(49, 49, 49);
     font-weight: bolder;
-    padding: 30px;
+    padding: 10px;
 }
 
 .formulario input {
-    margin: 5px;
+    margin: 3px;
 }
 
 #botoes {
