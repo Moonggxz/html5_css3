@@ -1,0 +1,131 @@
+@charset "UTF-8";
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body,html {
+    background-color: rgba(19, 19, 19, 0.63);
+    
+    min-height: 100vh;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: rgba(169, 208, 241, 0.781);
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.404);
+}
+
+header h1 {
+    text-align: center;
+    text-shadow: 0px 0px 8px rgba(63, 1, 1, 0.39);
+    padding: 15px;
+}
+
+header > nav > ul {
+    list-style-type: none;
+    width: 100%;
+}
+
+nav {
+    display: none;
+    width: 100%;
+
+}   
+
+#burger {
+    display: flex;
+    justify-content: center;
+    color: rgb(26, 40, 43);
+    background-color: rgba(3, 136, 136, 0.158);
+}
+
+#burger:hover {
+    background-color: rgba(4, 160, 160, 0.568);
+    color: rgb(14, 24, 26);
+    cursor: pointer;
+    transition-duration: .5s;
+}
+
+header a {
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bolder;
+    border-top: 1px solid black;
+    color: rgb(23, 32, 34);
+    background-color: rgba(4, 160, 160, 0.158);
+      
+}
+
+header a:hover {
+    background-color: rgba(4, 160, 160, 0.363);
+    color: rgb(18, 26, 27);
+    text-decoration: underline;
+    transition-duration: .3s;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    margin: 20px auto 20px auto;
+    margin-top: 10px;
+    padding: 20px;
+    background-image: linear-gradient(to top, rgb(178, 217, 252), aliceblue);
+    width: 70vw;
+    border-radius: 0px 0px 10px 10px;
+
+
+}
+
+main h2 {
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    background-image: linear-gradient(to right, rgba(0, 255, 255, 0.24), transparent);
+    border-radius: 8px;
+}
+
+main p {
+    text-align: justify;
+    font-weight: normal;
+    font-size: 1.15em;
+    text-indent: 15px;
+}
+
+#img01 {
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    border: 3px solid black;
+}
+
+
+footer {
+    font-weight: bolder;
+    color: aliceblue;
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px 10px 0px 0px;
+}
+
+footer a{
+    text-decoration: none;
+    color: rgba(168, 214, 255, 0.904);
+}
+
+footer a:hover{
+    text-decoration: underline;
+    color: rgba(103, 150, 190, 0.904);
+    transition-duration: .3s;
+}
