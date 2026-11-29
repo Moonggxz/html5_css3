@@ -1,0 +1,61 @@
+@charset "UTF-8";
+
+
+
+#burger {
+    display: none;
+}
+
+nav {
+    display: block;
+    
+}
+
+nav a{
+    margin-right: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    
+}
+
+header > nav > ul {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-end;
+    padding: 10px;
+
+}
+header li{
+    flex-basis: 130px;
+}
+
+main {
+    width: 85vw;
+}
+
+#info {
+    font-size: 1.2em;
+}
+
+.formulario {
+    max-width: 400px;
+    margin: 15px auto 0 auto;
+    display: flex;
+
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+
+
+.formulario input {
+    padding: 5px;
+}
+#botoes input{
+    padding: 20px;
+}
