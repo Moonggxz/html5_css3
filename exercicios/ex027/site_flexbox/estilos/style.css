@@ -8,7 +8,7 @@
 }
 
 body,html {
-    background-color: rgba(19, 19, 19, 0.63);
+    background-image: linear-gradient(to top, rgb(114, 114, 114), rgb(77, 77, 77));
     
     min-height: 100vh;
 }
@@ -74,8 +74,8 @@ header a:hover {
 }
 
 main {
-    display: flex;
-    flex: 1;
+    display: block;
+    flex: 1 1 auto;
     margin: 20px auto 20px auto;
     margin-top: 10px;
     padding: 20px;
@@ -96,9 +96,16 @@ main h2 {
 
 main p {
     text-align: justify;
-    font-weight: normal;
+    font-weight: 600;
     font-size: 1.15em;
     text-indent: 15px;
+    padding: 10px;
+    line-height: 25px;
+}
+
+#info {
+    font-size: 1.1em;
+    text-align: start;
 }
 
 #img01 {
@@ -110,6 +117,51 @@ main p {
 }
 
 
+
+
+
+.formulario {
+    margin-top: 15px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-image: linear-gradient(to bottom, rgb(141, 194, 240), rgb(177, 211, 240));
+}
+
+
+.formulario label {
+    color: rgb(49, 49, 49);
+    font-weight: bolder;
+    padding: 30px;
+}
+
+.formulario input {
+    margin: 7px;
+}
+
+#botoes {
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+#botoes input {
+    padding: 10px;
+    font-weight: bolder;
+    background-color: rgb(177, 255, 251);
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+#botoes input:hover {
+    cursor: pointer;
+    background-color: rgba(124, 206, 202, 0.5);
+    transition-duration: .3s;
+    
+}
+
 footer {
     font-weight: bolder;
     color: aliceblue;
@@ -119,13 +171,13 @@ footer {
     border-radius: 10px 10px 0px 0px;
 }
 
-footer a{
+a{
     text-decoration: none;
-    color: rgba(168, 214, 255, 0.904);
+    color: rgba(114, 146, 175, 0.904);
 }
 
-footer a:hover{
+a:hover{
     text-decoration: underline;
-    color: rgba(103, 150, 190, 0.904);
+    color: rgba(73, 106, 136, 0.904);
     transition-duration: .3s;
 }

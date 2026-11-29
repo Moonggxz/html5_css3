@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 
-<head>
+<head onresize="mudouTamanho()">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Re:fans</title>
@@ -19,7 +19,7 @@
         <span id="burger" class="material-symbols-outlined" onclick="abrirMenu()">menu</span>
         <nav id="conteudo">
             <ul>
-                <li><a href="#">Home</a></li>
+                <li><a href="index.html" target="_self">Home</a></li>
                 <li><a href="#">Ver Mais</a></li>
                 <li><a href="#">Sobre</a></li>
             </ul>
@@ -29,14 +29,42 @@
         <article>
             <img src="imagens/rem.ico" alt="Rem Cute" id="img01">
             <h2>Fanclube de Re: Zero</h2>
-            <p>Re:Zero – Começando uma Vida em Outro Mundo (Re:Zero kara Hajimeru Isekai Seikatsu) acompanha Subaru <br>
-                Natsuki, um adolescente que é transportado para um mundo de fantasia e descobre a habilidade "Retorno <br>  
-                pela Morte", voltando no tempo a cada vez que morre.</p>
+            <p><a href="https://www.crunchyroll.com/pt-br/series/GRGG9798R/rezero--starting-life-in-another-world-?srsltid=AY6E9606-YGtCl0n3SVOoWt1UqrGERegskBEcM9YK8Q0qBrYpem-tBnZ"
+                    target="_blank">Re:Zero</a> – Começando uma Vida em Outro Mundo (Re:Zero kara H ajimeru Isekai
+                Seikatsu) acompanha Subaru <br>
+                Natsuki, um adolescente que é transportado para um mundo de fantasia e descobre a habilidade "Retorno
+                <br>
+                pela Morte", voltando no tempo a cada vez que morre. <br>
+            </p>
+            <p>Não só re: zero falamos aqui, mas de varios outros animes como (Konosuba, Mushoku Tensei, Tensura, )</p>
+            <h2 id="info">Quer Cadastrar no nosso site para receber mais informações?</h2>
+            <section class="formulario">
+                <form action="cadastro.py" method="post" autocomplete="on">
+                    <div>
+                        <label for="inome">Nome</label>
+                        <input type="text" name="nome" id="inome" minlength="5" placeholder="Nome do Usuario" required>
+                    </div>
+                    <div>
+                        <label for="iemail">E-mail</label>
+                        <input type="email" name="email" id="iemail" minlength="8" maxlength="30"
+                            placeholder="xxxx@xxxx.xxx" required>
+                    </div>
+                    <div>
+                        <label for="isenha">Senha</label>
+                        <input type="password" name="senha" id="isenha" required>
+                    </div>
+                    <div id="botoes">
+                        <input type="submit" value="Enviar">
+                        <input type="reset" value="Limpar">
+                    </div>
+                </form>
+            </section>
         </article>
     </main>
 
     <footer>
-        <p>Site criado por Moonggxz Clique <a href="https://github.com/Moonggxz" target="_blank" rel="external">Aqui</a> para acessar o meu github</p>
+        <p>Site criado por Moonggxz Clique <a href="https://github.com/Moonggxz" target="_blank" rel="external">Aqui</a>
+            para acessar o meu github</p>
     </footer>
 
 
@@ -47,6 +75,12 @@
             } else {
                 conteudo.style.display = 'flex'
             }
+        }
+
+        function mudouTamanho() {
+            if (window.innerWidth >= 768) {
+                itens.style.display = 'flex'
+            } else { itens.style.display = 'none' }
         }
     </script>
 </body>
