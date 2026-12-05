@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout Pratica</title>
+    <style>
+        * { 
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        div.container {
+            text-align: center;
+
+            border: 3px solid aqua;
+            display: grid;
+            grid-template-rows: repeat(7, 100px);
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 100px;
+            grid-auto-columns: 120px;
+            gap: 10px;
+            grid-auto-flow: row; 
+            place-items: normal normal; /*Primeiro vem align depois justify*/
+            place-content: normal normal;
+        }
+
+        .caixa01 {
+            display: flex;
+            flex-flow: row wrap;
+            align-items: center;
+            justify-content: center;
+
+            border: 3.5px solid black;
+            grid-row: 1 / span 3;
+            grid-column: 1 / span 2;
+        }
+
+        .caixa02 {
+            border: 3px solid black;
+            grid-row: 1 / span 3;
+            grid-column: 3 / span 2;
+        }
+
+        .caixa03 {
+            border: 5px solid black;
+            grid-row: 5 / span 2;
+            grid-column: 2 / -2;
+        }
+
+        .caixa04 {
+            border: 5px solid black;
+            grid-area: 4 / 1 / span 3 / span 1;
+        }
+
+        .caixa05 {
+            border: 5px solid black; 
+            grid-area: 4 / 2 / span 1 / span 2;
+            border-radius: 50px
+        }
+
+        .caixa05 > button {
+            background-color: aqua;
+            width: 100%;
+            height: 100%;
+            border-radius: 50px;
+            font-size: 2em;
+            font-weight: bolder;
+        }
+
+        .caixa05 > button:hover {
+            background-color: crimson;
+            cursor: pointer;
+            transition-duration: 1.5s;
+            border: none;
+        }
+
+        .caixa06 {
+            border: 5px solid crimson;
+            grid-area: 4 / -2 / span 3 / -1; /*start row, start column, end row, end column*/
+        }
+
+        
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="caixa01">caixa01</div>
+        <div class="caixa02">caixa02</div>
+        <div class="caixa03">caixa03</div>
+        <div class="caixa04">caixa04</div>
+        <div class="caixa05"><button onclick="mudarCor()">Clique</button></div>
+        <div class="caixa06">caixa06</div>
+    </div>
+
+</body>
+</html>
